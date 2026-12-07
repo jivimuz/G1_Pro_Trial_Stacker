@@ -34,6 +34,17 @@ SKUS = [
     "g1.30tb.ai.12months_eft", "g1.play.2tb.ai", "g1.play.2tb.ai.student",
     "g1.play.ai", "g1.ai.2tb.12months_eft", "g1.ai.5tb.12months_eft",
     "g1.gemini.2tb.12months_eft",
+    # SKU AI Ultra lengkap (1 sampai 18 bulan)
+    "g1.ai.ultra.18months_eft", "g1.ai.ultra.15months_eft", "g1.ai.ultra.12months_eft",
+    "g1.ai.ultra.9months_eft", "g1.ai.ultra.6months_eft", "g1.ai.ultra.4months_eft",
+    "g1.ai.ultra.3months_eft", "g1.ai.ultra.2months_eft", "g1.ai.ultra.1month_eft",
+    # SKU AI Pro lengkap (1 sampai 18 bulan)
+    "g1.ai.pro.18months_eft", "g1.ai.pro.15months_eft", "g1.ai.pro.12months_eft",
+    "g1.ai.pro.9months_eft", "g1.ai.pro.6months_eft", "g1.ai.pro.4months_eft",
+    "g1.ai.pro.3months_eft", "g1.ai.pro.2months_eft", "g1.ai.pro.1month_eft",
+    # SKU tambahan lainnya
+    "g1.ai.ultra", "g1.ai.ultra.annual", "g1.ai.ultra_eft", "g1.ai.pro.annual",
+    "g1.ai.ultra.2tb", "g1.ai.ultra.5tb", "g1.ai.ultra.monthly", "g1.ai.pro.monthly",
 ]
 EXCLUDE_MONTHS = 15.0          # Varian 15 bulan akan gagal saat kasir dimunculkan, langsung dikecualikan
 PORTS = ("16384", "7555", "16416", "16448", "62001", "21503")
