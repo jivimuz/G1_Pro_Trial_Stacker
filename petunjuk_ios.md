@@ -1,3 +1,4 @@
+<!-- Repositori: jivimuz/G1_Pro_Trial_Stacker -->
 # Petunjuk Penggunaan Versi iOS (macOS + iOS Simulator)
 
 Alat ini menyediakan dukungan untuk lingkungan macOS dan iOS Simulator (`xcrun simctl` + Frida + StoreKit).

@@ -1,3 +1,4 @@
+# Repositori: jivimuz/G1_Pro_Trial_Stacker
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Plan A：30GB + Gmail Add On → 30GB + AI Ultra → AI Ultra.

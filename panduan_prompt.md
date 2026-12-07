@@ -1,3 +1,4 @@
+<!-- Repositori: jivimuz/G1_Pro_Trial_Stacker -->
 # Panduan Prompt (Versi Eksekusi Cepat untuk Model)
 
 > Dapat langsung dimasukkan ke dalam posisi prompt sistem. Ini bukan "permainan peran", melainkan batasan eksekusi.

@@ -1,3 +1,4 @@
+<!-- Repositori: jivimuz/G1_Pro_Trial_Stacker -->
 # Google AI Pro Uji Coba Gratis Terpadu · Versi Ringkas
 
 Satu pintu masuk, satu skrip penggerak, dua berkas pustaka, satu modul penagihan, satu adb. Sepenuhnya mandiri secara offline (frida-server diunduh otomatis jika tidak ada).

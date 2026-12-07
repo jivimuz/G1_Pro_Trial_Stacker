@@ -1,3 +1,4 @@
+rem Repositori: jivimuz/G1_Pro_Trial_Stacker
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"

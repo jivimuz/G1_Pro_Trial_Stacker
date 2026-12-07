@@ -1,3 +1,4 @@
+<!-- Repositori: jivimuz/G1_Pro_Trial_Stacker -->
 <h1 align="center">G1 Pro Trial Stacker</h1>
 
 <p align="center">
@@ -20,8 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/rencana-18-bulan.png" alt="Halaman Paket Google One: 18 bulan masa uji coba, Google AI Pro (5 TB), JP¥0/bulan" width="46%">
-  <img src="assets/langganan_play.png" alt="Halaman Langganan Play" width="46%">
+  <img src="assets/img.jpg" alt="Halaman Paket Google One: 18 bulan masa uji coba, Google AI Pro (5 TB), JP¥0/bulan" width="46%">
 </p>
 
 ## Mengapa Menggunakannya

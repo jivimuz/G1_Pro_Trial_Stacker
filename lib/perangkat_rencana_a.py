@@ -1,3 +1,4 @@
+# Repositori: jivimuz/G1_Pro_Trial_Stacker
 """Fungsi lingkungan adb, root, Frida, dan Google One yang diperlukan oleh Rencana A."""
 
 import os

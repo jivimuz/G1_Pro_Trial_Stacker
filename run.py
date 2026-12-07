@@ -1,3 +1,4 @@
+# Repositori: jivimuz/G1_Pro_Trial_Stacker
 # -*- coding: utf-8 -*-
 """Google AI Pro 免费试用叠加 · 最小可执行版 (Penumpukan Uji Coba Gratis Google AI Pro · Versi Minimal Dapat Dieksekusi)
 

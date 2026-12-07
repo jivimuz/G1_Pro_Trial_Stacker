@@ -1,3 +1,4 @@
+# Repositori: jivimuz/G1_Pro_Trial_Stacker
 #!/usr/bin/env bash
 cd "$(dirname "$0")"
 echo "=== Memulai G1 Pro Trial Stacker (Versi Android / Mac) ==="
