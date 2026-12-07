@@ -56,7 +56,7 @@ Setelah berhasil, beranda Google One "Paket Saat Ini" akan berubah menjadi **Goo
 ## Apa yang Dilakukannya
 
 <p align="center">
-  <img src="assets/rencana-18-bulan.png" alt="Halaman paket uji coba 18 bulan" width="46%">
+  <img src="assets/img.jpg" alt="Halaman paket uji coba 18 bulan" width="46%">
 </p>
 
 ```
